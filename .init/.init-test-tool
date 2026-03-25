@@ -1,0 +1,4 @@
+{
+    "command": "npm run test",
+    "working_directory": "/home/kavia/workspace/code-generation/fraud-claims-management-system-2268-2918/fraud_claim_frontend"
+}
